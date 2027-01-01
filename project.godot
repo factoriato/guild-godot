@@ -1,0 +1,17 @@
+; Guild addon development project: tests and the sample.
+config_version=5
+
+[application]
+
+config/name="Guild SDK"
+config/version="1.4.1"
+run/main_scene="res://sample/main.tscn"
+config/features=PackedStringArray("4.3")
+
+[autoload]
+
+Guild="*res://addons/guild/guild.gd"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/guild/plugin.cfg")
